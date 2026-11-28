@@ -2,4 +2,4 @@
 .venv-1/
 __pycache__/
 *.pyc
-.DS_Spython -m uvicorn app.main:app --reloadtore
+.DS_Spython
